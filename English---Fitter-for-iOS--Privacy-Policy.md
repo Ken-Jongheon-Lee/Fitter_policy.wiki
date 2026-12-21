@@ -1,57 +1,86 @@
-Fitter - bike > Privacy Policy
-Privacy Policy
-Jongheon Lee built the Fitter - bike app as a Commercial app. This SERVICE is provided by Jongheon Lee and is intended for use as is.
+# Fitter - bike: Privacy Policy
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Effective date: 2026-12-21 (previous version: 2020-10-21)
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+Fitter - bike ("Fitter", "the app") is developed and operated by Jongheon Lee ("I", "me"). This policy explains what data the app handles, where it goes, and how you can control or delete it.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Fitter - bike unless otherwise defined in this Privacy Policy.
+## 1. Summary
 
-Information Collection and Use
+- Fitting videos, measurements, bike records and settings are stored on your device by default.
+- If iCloud backup is on, they also sync to **your own private iCloud database**. I cannot read your iCloud data.
+- Data leaves your device to my servers only in the cases listed in section 3, and photo or video data only when you opt in.
+- The app does not require an account. It uses an anonymous ID for uploads.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## 2. Data stored on your device and in your iCloud
 
-Log Data
+| Data | Where |
+|---|---|
+| Fitting videos, joint points and analysis results | Device, and your private iCloud (when iCloud backup is on) |
+| Bike records, bike photos and frame measurements | Device, and your private iCloud (when iCloud backup is on) |
+| Ride checks, including pain reports you enter | Device, and your private iCloud (when iCloud backup is on) |
+| Body settings (height, crank length, etc.) and preferences | Device, and iCloud key-value storage |
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+Pain reports are information you type in about how a ride felt. The app does not use HealthKit and does not read data from the Health app.
 
-Cookies
+You can turn iCloud backup off in the app settings. Data already in your iCloud stays there until you delete it in the app or in your iCloud settings.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+## 3. Data sent to me (Google Firebase)
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+I use Google Firebase (Google LLC) to run the following features. Data is linked to an anonymous Firebase ID, not to your name or email.
 
-Service Providers
+| Feature | Data sent | When |
+|---|---|---|
+| Fitting training data sharing | Fitting video frames, joint points, bike type, crank length, pain answers | Only if you agree on the consent screen |
+| Bike photo sharing | Bike side photo, measured points and tire size | Only if you agree (same consent) |
+| Bike model submission | Bike brand, model, size and frame measurements (no photo) | When you choose to submit a model that is not in the catalog |
+| Feedback | The message you write and app/device version | When you send feedback |
+| Strava connection | Strava authorization codes and tokens are exchanged through my server; activity notifications store your Strava athlete ID and a push token | Only if you connect Strava |
+| App diagnostics and analytics | App usage events, crash and device information (Firebase Analytics) | While using the app |
 
-I may employ third-party companies and individuals due to the following reasons:
+Shared training data is used only to improve pose and bike detection in Fitter. You can withdraw consent at any time in the app. Withdrawing deletes the files you uploaded from my storage.
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## 4. Third-party services
 
-Security
+- **Google Firebase** (Analytics, Authentication, Storage, Firestore, Cloud Functions, Cloud Messaging, Remote Config, App Check)
+- **Google AdMob** shows ads. If you allow tracking on the App Tracking Transparency prompt, ads may be personalized and AdMob may use your device advertising identifier. If you do not allow it, ads are not personalized.
+- **Strava** (optional). The app reads your activities with the permission you grant (activity:read_all) to show ride information and match rides with your bikes. Disconnecting in the app revokes access.
+- **Apple iCloud / CloudKit** for syncing your own data, and **Apple WeatherKit** with your approximate location to suggest cycling clothes. Location is used only for the weather request and is not sent to me.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Each service handles data under its own privacy policy.
 
-Links to Other Sites
+## 5. Permissions
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+- **Camera**: recording and analyzing your fitting and taking bike photos. Recording happens only while the capture screen is open.
+- **Photo library (add only)**: saving result images and videos when you ask.
+- **Location (when in use, approximate)**: weather-based clothing advice.
+- **Notifications**: Strava activity notifications, if you turn them on.
+- **Tracking**: personalized ads, only if you allow it.
 
-Children’s Privacy
+## 6. Retention and deletion
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
+- Data on your device and in your iCloud stays until you delete it in the app, delete the app, or delete it from iCloud.
+- Shared training data and bike photos are kept until you withdraw consent, which deletes them.
+- Feedback and bike model submissions are kept as long as they are useful to improve the app. Ask me to delete them at the email below.
+- Strava notification mappings are deleted when you turn off notifications or disconnect Strava.
 
-Changes to This Privacy Policy
+To ask for access to or deletion of any data I hold, email me with the date you sent it. Because uploads use an anonymous ID, I may ask for details to find your data.
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+## 7. Security
 
-This policy is effective as of 2020-10-21
+Data is sent over encrypted connections. Server storage rules allow each anonymous ID to write only to its own path, and uploaded files cannot be read back by other users. No method of transmission or storage is completely secure.
 
-Contact Us
+## 8. Children
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at kenjongheonlee@gmail.com.
+The app is not directed at children under 13, and I do not knowingly collect their personal information. If you believe a child has sent data, contact me and I will delete it.
 
-This privacy policy page was created at privacypolicytemplate.net and modified/generated by App Privacy Policy Generator
+## 9. Changes
+
+I will post changes on this page and update the effective date.
+
+## 10. Contact
+
+kenjongheonlee@gmail.com
+
+---
+
+Other languages: [한국어](https://github.com/Ken-Jongheon-Lee/Fitter_policy/wiki/한글-피터-for-iOS-개인-보호-정책)
